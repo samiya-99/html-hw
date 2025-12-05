@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>home-work</title>
+</head>
+<body>
+    <form>
+        <h1>Student Registration System</h1>
+        <hr>
+        <h3>Student Registration Form</h3>
+        <fieldset>
+            <legend>Personal Information</legend>
+            <p>
+                <label for="Full Name">Full name:</label><br><br>
+                <input type="Enter Full Name" placeholder="Enter Full name">
+            </p>
+            <p>
+                <label for="Age" >Age</label><br><br>
+                <input type="Enter Age" placeholder="Enter Age">
+            </p>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>
+                Academic Information
+            </legend>
+            <p>
+                <label for="Course">Course</label><br><br>
+                <select  id="Course" required>
+                    <option value="">Select a course</option>
+                    <option value="Computer Science">Computer Science And technology</option>
+                    <option value="Mathematics">Mathematics</option>
+                    <option value="Physics">Physics</option>
+                    <option value="Bioloogy">Bioloogy</option>
+                    <option value="Literature">Literature</option>
+                    <option value="Accounting">Accounting</option>
+                </select>
+            </p>
+            <p>
+                <lebel for="Email Address:">Email Address:</lebel><br><br>
+                <input type="Enter Email Address" placeholder="Enter Email Address">
+            </p>
+        </fieldset>
+        <fieldset>
+            <legend>
+                additional Information
+            </legend>
+            <label for="Comments">Comments</label><br>
+            <textarea name="Comments" id="Comments"  placeholder="Any additionnal information" cols="35" rows="6px"></textarea>
+        </fieldset>
+        <p>
+            <button>Submit</button>
+        </p>
+        
+        <hr>
+        <h2>Registered Student</h2>
+        <table border="1" cellpadding="9" cellspacing="2">
+            <tr>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Course</th>
+            <th>Email</th>
+            <th>Action</th>
+        </tr>
+        <tr>
+            <td>samiya</td>
+            <td>20</td>
+            <td>Full Stack Development with Laravel</td>
+            <td>samiya@gmail.com</td>
+            <td>Delet</td>
+        </tr>
+        <tr>
+            <td>Noyem</td>
+            <td>23</td>
+            <td>Frontend Development with React</td>
+            <td>Noyem@gmail.com</td>
+            <td>Delet</td>
+        </tr>
+        </table><br><br>
+    </form>
+</body>
+</html>
